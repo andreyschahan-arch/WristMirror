@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">腕镜</string>
-    <string name="connection_channel_name">手表连接</string>
-    <string name="connection_channel_description">本机蓝牙连接和表盘传输</string>
-    <string name="connection_notification_title">腕镜</string>
+    <string name="app_name">FaceChanger</string>
+    <string name="connection_channel_name">Подключение к часам</string>
+    <string name="connection_channel_description">Локальное подключение по Bluetooth и передача циферблатов</string>
+    <string name="connection_notification_title">FaceChanger</string>
 </resources>
+
